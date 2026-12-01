@@ -1,7 +1,7 @@
 {
-  "versionName": "0.2.96",
-  "apkUrl": "VPN-Gate-Client-0.2.96.apk",
-  "sha256": "a16c352acd39c6feef3ff87140190b534475e82e180c70fa3e0da5e9651ecf3e",
+  "versionName": "0.2.97",
+  "apkUrl": "VPN-Gate-Client-0.2.97.apk",
+  "sha256": "d25ce28805c7751911568064981f0e58415a918c596bd6f8d0a0151f8cb5c2f9",
   "package": "com.vpngateclient.mobile",
-  "notes": "- Release 0.2.96 so a tagged tree carries the channel publish fix (kaydream)\n- Record the on-device verdict: 0.2.95 carrying traffic, and how adb got back in (kaydream)\n- Record the five-release backfill and the channel regression it caused (kaydream)\n- Record the 0.2.95 channel publish and its read-back checks (kaydream)\n- Fix the unreachable --repo publish path and test it end to end (kaydream)\n- Record that the 0.2.95 channel is signed but not uploaded (kaydream)\n- Correct the carrier-loss comment now that the pivot is gone (kaydream)"
+  "notes": "- Release 0.2.97: a tunnel that answers no probe is not \"carrying traffic\" (kaydream)\n- Record the green v0.2.96 tag run and the channel it published (kaydream)"
 }
