@@ -1,6 +1,7 @@
 {
-  "versionName": "0.2.95",
-  "apkUrl": "VPN-Gate-Client-0.2.95.apk",
-  "sha256": "ce63f9ea86cb4d5b205ea937b1d731c3629cdddc0ee6d231cb8ec41106487573",
-  "package": "com.vpngateclient.mobile"
+  "versionName": "0.2.91",
+  "apkUrl": "VPN-Gate-Client-0.2.91.apk",
+  "sha256": "f8d92c3fa073c525708f546994cbf422eb047679d2fbd2ce4c53951000381719",
+  "package": "com.vpngateclient.mobile",
+  "notes": "- Report a real tunnel RTT and probe success ratio, and sort from the home list (0.2.91) (kaydream)\n- Record the 0.2.90 channel publish and the phone's signed read-back (kaydream)"
 }
