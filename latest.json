@@ -1,7 +1,7 @@
 {
-  "versionName": "0.2.97",
-  "apkUrl": "VPN-Gate-Client-0.2.97.apk",
-  "sha256": "d25ce28805c7751911568064981f0e58415a918c596bd6f8d0a0151f8cb5c2f9",
+  "versionName": "0.2.98",
+  "apkUrl": "VPN-Gate-Client-0.2.98.apk",
+  "sha256": "26f8819f4319b7e2ddd065312979f7e98cb6de87c9ee967dab109794c402dd94",
   "package": "com.vpngateclient.mobile",
-  "notes": "- Release 0.2.97: a tunnel that answers no probe is not \"carrying traffic\" (kaydream)\n- Record the green v0.2.96 tag run and the channel it published (kaydream)"
+  "notes": "- Release 0.2.98: a stalling tunnel is evidence, and a dial past 30 s is abandoned (kaydream)"
 }
