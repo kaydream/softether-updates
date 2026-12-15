@@ -1,7 +1,7 @@
 {
-  "versionName": "0.2.107",
-  "apkUrl": "VPN-Gate-Client-0.2.107.apk",
-  "sha256": "bbc27ad7ccb383be8da9ed37506c18645395a96fe913978a4acabbde364b0c5f",
+  "versionName": "0.2.108",
+  "apkUrl": "VPN-Gate-Client-0.2.108.apk",
+  "sha256": "4c4a60a0d67674f5b014d63c1e772f6040732ad081ebec06c9d5df2bb1479f93",
   "package": "com.vpngateclient.mobile",
-  "notes": "0.2.107: every number in the Ping column is kept (1-9 ms rows no longer show as unmeasured), and the Ping sort follows the listed column the row displays."
+  "notes": "0.2.108: Windows-style KeepConnect in-tunnel HTTP keepalive every 50 s; every Ping-column number kept and Ping sort follows the listed column."
 }
