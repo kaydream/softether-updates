@@ -1,7 +1,7 @@
 {
-  "versionName": "0.2.106",
-  "apkUrl": "VPN-Gate-Client-0.2.106.apk",
-  "sha256": "11b97f07cf70667746878ccf77fd8c2273df797767ab59073403500848a94fa1",
+  "versionName": "0.2.107",
+  "apkUrl": "VPN-Gate-Client-0.2.107.apk",
+  "sha256": "bbc27ad7ccb383be8da9ed37506c18645395a96fe913978a4acabbde364b0c5f",
   "package": "com.vpngateclient.mobile",
-  "notes": "0.2.106: Find Best leads with UDP-capable, ping-measured servers, then lowest uptime and highest bandwidth \u2014 the order that streams video. 0.2.103: a tunnel that is still carrying traffic is no longer torn down by the starvation guard."
+  "notes": "0.2.107: every number in the Ping column is kept (1-9 ms rows no longer show as unmeasured), and the Ping sort follows the listed column the row displays."
 }
