@@ -1,7 +1,7 @@
 {
-  "versionName": "0.2.108",
-  "apkUrl": "VPN-Gate-Client-0.2.108.apk",
-  "sha256": "4c4a60a0d67674f5b014d63c1e772f6040732ad081ebec06c9d5df2bb1479f93",
+  "versionName": "0.2.109",
+  "apkUrl": "VPN-Gate-Client-0.2.109.apk",
+  "sha256": "50667369e76ec18e7173c30734f5a4a74a4103104d588fb391b533a97d0dc5d0",
   "package": "com.vpngateclient.mobile",
-  "notes": "0.2.108: Windows-style KeepConnect in-tunnel HTTP keepalive every 50 s; every Ping-column number kept and Ping sort follows the listed column."
+  "notes": "- Keep artifact uploads from blocking releases when the quota is full (kaydream)\n- Add two-level server sorting and keep list scroll on connect (0.2.109) (kaydream)\n- Record the user's rule: a failed dial is not retried on the same server (kaydream)"
 }
