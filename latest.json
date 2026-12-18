@@ -1,7 +1,7 @@
 {
-  "versionName": "0.2.109",
-  "apkUrl": "VPN-Gate-Client-0.2.109.apk",
-  "sha256": "50667369e76ec18e7173c30734f5a4a74a4103104d588fb391b533a97d0dc5d0",
+  "versionName": "0.2.110",
+  "apkUrl": "VPN-Gate-Client-0.2.110.apk",
+  "sha256": "00aeeb1fb3393306f3d5f4888f3e6834e88c71d4a882080b822b3c41db56aeed",
   "package": "com.vpngateclient.mobile",
-  "notes": "- Keep artifact uploads from blocking releases when the quota is full (kaydream)\n- Add two-level server sorting and keep list scroll on connect (0.2.109) (kaydream)\n- Record the user's rule: a failed dial is not retried on the same server (kaydream)"
+  "notes": "- Apply the second sort last, and keep the UDP-accel verdict per server (0.2.110) (kaydream)\n- Record the published 0.2.109 soak and parse current monitor lines (kaydream)"
 }
