@@ -1,7 +1,7 @@
 {
-  "versionName": "0.2.111",
-  "apkUrl": "VPN-Gate-Client-0.2.111.apk",
-  "sha256": "86fcf80b3ff92c1b0b1ba4b4d3e6b701f63925200c4fac1afe037addff011a78",
+  "versionName": "0.2.112",
+  "apkUrl": "VPN-Gate-Client-0.2.112.apk",
+  "sha256": "feadf4fe8d3b66ca4ba5a5370fce988bd8a5d9d979631134e559daf27e76f19e",
   "package": "com.vpngateclient.mobile",
-  "notes": "- Let a revoked UDP-accel leg re-arm and require a real drought (0.2.111) (kaydream)"
+  "notes": "- Shorten home Favourites tab label to FAV (0.2.112) (kaydream)"
 }
