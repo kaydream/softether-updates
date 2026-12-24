@@ -1,7 +1,6 @@
 {
-  "versionName": "0.2.112",
-  "apkUrl": "VPN-Gate-Client-0.2.112.apk",
-  "sha256": "feadf4fe8d3b66ca4ba5a5370fce988bd8a5d9d979631134e559daf27e76f19e",
-  "package": "com.vpngateclient.mobile",
-  "notes": "- Shorten home Favourites tab label to FAV (0.2.112) (kaydream)"
+  "versionName": "0.2.117",
+  "apkUrl": "VPN-Gate-Client-0.2.117.apk",
+  "sha256": "083114a266a63ee2f0799cb09ae807629e236e4130735db99f0c238e84a60a34",
+  "package": "com.vpngateclient.mobile"
 }
