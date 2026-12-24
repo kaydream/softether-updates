@@ -2,5 +2,6 @@
   "versionName": "0.2.117",
   "apkUrl": "VPN-Gate-Client-0.2.117.apk",
   "sha256": "083114a266a63ee2f0799cb09ae807629e236e4130735db99f0c238e84a60a34",
-  "package": "com.vpngateclient.mobile"
+  "package": "com.vpngateclient.mobile",
+  "notes": "- Restore working connection path and offer UDP acceleration V2 (0.2.117) (kaydream)\n- Record Step 165 on-device update-channel check at 0.2.112 (kaydream)"
 }
