@@ -1,7 +1,7 @@
 {
-  "versionName": "0.2.118",
-  "apkUrl": "VPN-Gate-Client-0.2.118.apk",
-  "sha256": "305039a7d21f852b798d9229eb85ad73eee15c0cecdbee10c4bd3b0d06960947",
+  "versionName": "0.2.119",
+  "apkUrl": "VPN-Gate-Client-0.2.119.apk",
+  "sha256": "575c0fa64d6cd960e258c193a9141ea6a2bd8edd186388c26da08b82fa8819a6",
   "package": "com.vpngateclient.mobile",
-  "notes": "- Redial a one-way-dead tunnel on its first failed probe (0.2.118) (kaydream)"
+  "notes": "- Avoid silent UDP-acceleration ports in Find Best (0.2.119) (kaydream)\n- Record 0.2.118 channel publication in Step 168 (kaydream)"
 }
