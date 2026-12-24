@@ -1,7 +1,7 @@
 {
-  "versionName": "0.2.119",
-  "apkUrl": "VPN-Gate-Client-0.2.119.apk",
-  "sha256": "575c0fa64d6cd960e258c193a9141ea6a2bd8edd186388c26da08b82fa8819a6",
+  "versionName": "0.2.120",
+  "apkUrl": "VPN-Gate-Client-0.2.120.apk",
+  "sha256": "f7a18eeaac41392849fbad32a6c18cb71fbe0cdc3a23acf957c519566fc550aa",
   "package": "com.vpngateclient.mobile",
-  "notes": "- Avoid silent UDP-acceleration ports in Find Best (0.2.119) (kaydream)\n- Record 0.2.118 channel publication in Step 168 (kaydream)"
+  "notes": "- Order Find Best by ping<5ms, JP, uptime, bandwidth (0.2.120) (kaydream)\n- Record 0.2.119 on-device verification and silent-accel rejection (kaydream)\n- Record 0.2.119 channel publication in Step 169 (kaydream)"
 }
