@@ -1,7 +1,7 @@
 {
-  "versionName": "0.2.122",
-  "apkUrl": "VPN-Gate-Client-0.2.122.apk",
-  "sha256": "edd544d30a71b73d04792eac17fe4fdb6850d426f916baee44c03cbcd7f424e9",
+  "versionName": "0.2.123",
+  "apkUrl": "VPN-Gate-Client-0.2.123.apk",
+  "sha256": "13e6deaf28d55a3071036c07dc3adbc4b68b121eef72d4fa8aa710091d0837ff",
   "package": "com.vpngateclient.mobile",
-  "notes": "- Accept verified accel-silent tunnels and gate Find Best on real RTT (0.2.122) (kaydream)"
+  "notes": "- Prefer relays whose UDP acceleration port answered in Find Best (0.2.123) (kaydream)\n- Record Step 174 throughput investigation in the verification log (kaydream)\n- Record 0.2.122 on-device soak verification (Step 173) (kaydream)\n- Record 0.2.122 release and channel publication (kaydream)"
 }
