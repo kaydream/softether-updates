@@ -1,7 +1,7 @@
 {
-  "versionName": "0.2.123",
-  "apkUrl": "VPN-Gate-Client-0.2.123.apk",
-  "sha256": "13e6deaf28d55a3071036c07dc3adbc4b68b121eef72d4fa8aa710091d0837ff",
+  "versionName": "0.2.124",
+  "apkUrl": "VPN-Gate-Client-0.2.124.apk",
+  "sha256": "94cb024d15c93e48b205a2b35296aab0169d45b03b839b31d08e5597ee0af072",
   "package": "com.vpngateclient.mobile",
-  "notes": "- Prefer relays whose UDP acceleration port answered in Find Best (0.2.123) (kaydream)\n- Record Step 174 throughput investigation in the verification log (kaydream)\n- Record 0.2.122 on-device soak verification (Step 173) (kaydream)\n- Record 0.2.122 release and channel publication (kaydream)"
+  "notes": "- Fix Find Best rejecting its top candidate when already connected (0.2.124) (kaydream)\n- Log accel tiers in Find Best ranking evidence and record Step 178 (kaydream)\n- Record the continued 0.2.123 Find Best device check (Step 177) (kaydream)\n- Record 0.2.123 release, channel verification and Find Best device check (Step 176) (kaydream)"
 }
