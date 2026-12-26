@@ -1,7 +1,7 @@
 {
-  "versionName": "0.2.120",
-  "apkUrl": "VPN-Gate-Client-0.2.120.apk",
-  "sha256": "f7a18eeaac41392849fbad32a6c18cb71fbe0cdc3a23acf957c519566fc550aa",
+  "versionName": "0.2.121",
+  "apkUrl": "VPN-Gate-Client-0.2.121.apk",
+  "sha256": "683bcb3d9a846843a5c9fa25eaf19eb9512da70759a1a8c13108107b8ac13285",
   "package": "com.vpngateclient.mobile",
-  "notes": "- Order Find Best by ping<5ms, JP, uptime, bandwidth (0.2.120) (kaydream)\n- Record 0.2.119 on-device verification and silent-accel rejection (kaydream)\n- Record 0.2.119 channel publication in Step 169 (kaydream)"
+  "notes": "- Fix Find Best candidate selection and dial speed (0.2.121) (kaydream)\n- Record 0.2.120 Find Best run outcome (kaydream)\n- Record 0.2.120 channel publication (kaydream)"
 }
