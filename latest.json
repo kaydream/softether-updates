@@ -1,7 +1,7 @@
 {
-  "versionName": "0.2.125",
-  "apkUrl": "VPN-Gate-Client-0.2.125.apk",
-  "sha256": "0aeb52b4271f1d54122937f4ba37ad2637264d4d4c761def4005897a06ae9e73",
+  "versionName": "0.2.126",
+  "apkUrl": "VPN-Gate-Client-0.2.126.apk",
+  "sha256": "d2d3a207049d78fa08024b8c095d6f3220edefcf9921c56f142be070cf3f99d6",
   "package": "com.vpngateclient.mobile",
-  "notes": "- Demote accel-answered relays whose verification measured slow probes (0.2.125) (kaydream)\n- Record why public-vpn-120's accel tunnel logged 9-25s probes and 70% stability (kaydream)\n- Record on-device verification of the 0.2.124 Find Best self-rejection fix (kaydream)"
+  "notes": "- Order Find Best by ping, JP, uptime, bandwidth; bound dial through DHCP (0.2.126) (kaydream)"
 }
